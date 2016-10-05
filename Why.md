@@ -1,0 +1,9 @@
+Se debe evaluar de una manera visual los parámetros de crecimiento según el estado nutricional y que tanto las variables previamente mencionadas han generado un impacto en la salud de los niños prematuros y/o de bajo peso al nacer durante su primer año de vida:
+T1: Descubrir el impacto que tienen las variables de tipo socio económico sobre el crecimiento de los niños prematuros y/o de bajo peso al nacer, dichas variables son: el Per cápita y el  nivel educativo padres.
+T2: Descubrir el impacto que tienen las variables de tipo prenatales sobre el crecimiento de los niños prematuros y/o de bajo peso al nacer, dichas variables son: edad de la madre, talla y peso de los padres.
+T3: Descubrir el impacto que tienen las variables de tipo gineco-obstétricas sobre el crecimiento de los niños prematuros y/o de bajo peso al nacer, dichas variables son: madre primípara, número de controles prenatales, embarazo deseado. 
+T4: Descubrir el impacto que tienen las variables de tipo nacimiento sobre el crecimiento de los niños prematuros y/o de bajo peso al nacer, dichas variables son: medidas antropométricas al nacer (peso, talla y perímetro cefálico), sexo, edad gestacional, presencia de retardo del crecimiento intrauterino y prematuridad.
+T5: Descubrir el impacto que tiene el tipo de alimentación sobre el crecimiento de los niños prematuros y/o de bajo peso al nacer.
+T6: Resumir las variables y el grado en el que afectan el crecimiento de los niños prematuros 
+T6: Diferenciar por género el impacto que diferentes variables pueden tener en el crecimiento, teniendo en cuenta que existe una diferencia en el desarrollo de niños y niñas.
+T7: Comparar curvas de crecimiento que se generen mediante los datos de la fundación canguro con las curvas estándares de crecimiento existentes como las de Fenton y la OMS.
