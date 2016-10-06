@@ -5,4 +5,5 @@
 
 <p align="justify">Teniendo en cuenta que existen registros suficientes con las diferentes medidas antropométricas de los niños que ingresaron al PMCI durante su primer año de vida, se pretende generar las curvas de crecimiento que ésta población ha presentado, para el peso la talla y el perímetro cefálico. Por lo que se utilizaría como marca líneas. Los gráficos de línea son comunes en este tipo de estudios, y los expertos están familiarizados estos, por lo que son los más adecuados para realizar las comparaciones correspondientes.
 El usuario a través de filtros podría observar las curvas de crecimiento para un grupo específico, por ejemplo: ver las curvas de crecimiento para los niños que fueron alimentados con leche materna exclusivamente. De tal forma que el experto pueda tener un seguimiento longitudinal del crecimiento en niños prematuros permitiéndole detectar individuos y/o grupos en riesgo nutricional, visualizando al mismo tiempo el impacto que las diferentes variables han tenido en el desarrollo de los mismos.</p>	
-![mockup principal](https://github.com/deisydiazp/VisualAnalytics/blob/master/Mockup_1.jpg)
+![mockup principal](https://github.com/deisydiazp/VisualAnalytics/blob/master/Mockup_1.jpg)<br>
+![mockup 2](https://github.com/deisydiazp/VisualAnalytics/blob/master/Mockup_2.jpg)
