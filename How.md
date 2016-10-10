@@ -7,3 +7,5 @@
 El usuario a través de filtros podría observar las curvas de crecimiento para un grupo específico, por ejemplo: ver las curvas de crecimiento para los niños que fueron alimentados con leche materna exclusivamente. De tal forma que el experto pueda tener un seguimiento longitudinal del crecimiento en niños prematuros permitiéndole detectar individuos y/o grupos en riesgo nutricional, visualizando al mismo tiempo el impacto que las diferentes variables han tenido en el desarrollo de los mismos.</p>	
 ![mockup principal](https://github.com/deisydiazp/VisualAnalytics/blob/master/Mockup_1.jpg)<br>
 ![mockup 2](https://github.com/deisydiazp/VisualAnalytics/blob/master/Mockup_2.jpg)
+Primera Versión
+![index.html](https://github.com/deisydiazp/VisualAnalytics/blob/master/index.png)
