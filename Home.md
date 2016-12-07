@@ -1,4 +1,5 @@
 # ANALÍTICA VISUAL SOBRE CRECIMIENTO EN NIÑOS PREMATUROS DURANTE SU PRIMER AÑO
+http://indicadorescna.uniandes.edu.co/limesurvey/images/presentacion.pdf
 
 ## Planteamiento del problema:
 <p align="justify">Con el proyecto de Visual Analytics buscamos desarrollar un sistema que nos permita representar de una manera visual los datos suministrados por la Fundación canguro, esto permitirá un análisis exploratorio de la información, con lo que se podrá presentar y confirmar resultados conocidos, pero sobre todo plantear nuevas hipótesis de investigación. Ya que a través de modelos de visualización e interacción un usuario puede encontrar patrones visuales que le permitirán analizar y tomar decisiones a partir de grandes cantidades de información que antes no podían ser fácilmente representadas.
